@@ -19,7 +19,7 @@
 
 #### **Sprintziel**
 
-(Features, Optimierung, Adressierung d. Risikos, Validierung einer Annahme)  ![Unbenannt](uploads/62f558ffd743ff24101e5f4ea62b1b76/Unbenannt.PNG)
+(Features, Optimierung, Adressierung d. Risikos, Validierung einer Annahme)  
 </td>
 <td>
 
@@ -34,7 +34,7 @@
 
 #### **Produktname**
 
-(Wie heißt das Produkt? Bspw. Idealize Frontend)    ![Produktname](uploads/42d5494e31a102c222a114e1e88bc5b1/Produktname.PNG)
+(Wie heißt das Produkt? Bspw. Idealize Frontend)   
 </td>
 <td>
 
@@ -49,7 +49,7 @@
 
 #### **Sprint**
 
-(Sprintbezeichnung und Nummer + Von/Bis-Datum) ![Info](uploads/156b14d1469208ea76e7d26a2119929a/Info.PNG)
+(Sprintbezeichnung und Nummer + Von/Bis-Datum) 
 </td>
 <td>
 
@@ -64,7 +64,7 @@
 
 #### **Herangehensweise**
 
-(Wie soll das Sprintziel erreicht werden?) ![Rotation](uploads/232f7727c47a2f056d4999ba8f4f154f/Rotation.PNG)
+(Wie soll das Sprintziel erreicht werden?) 
 </td>
 <td>
 
@@ -79,7 +79,7 @@
 
 #### **Überprüfung**
 
-(Wie kann überprüft werden, dass das Sprintziel erreicht wird? Performance Messung - Bspw.  3 von 5 Tests sollten  erfolgreich sein)  ![%C3%9Cberpr%C3%BCfung](uploads/2f9319fd25aefa9b4c0f5c95559423f1/%C3%9Cberpr%C3%BCfung.PNG)
+(Wie kann überprüft werden, dass das Sprintziel erreicht wird? Performance Messung - Bspw.  3 von 5 Tests sollten  erfolgreich sein) 
 </td>
 <td>
 
