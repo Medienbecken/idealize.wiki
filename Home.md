@@ -56,7 +56,7 @@
 * [Bulb Icon (Ilias)](https://ilias.hs-heilbronn.de/ilias.php?ref_id=583947&cmd=return&cmdClass=ilrepositorygui&cmdNode=xo&baseClass=ilrepositorygui&redirectSource=ilobjfoldergui&cmdMode=)
 * [InduKo - Integration Übersicht (Miro)](https://miro.com/app/board/uXjVOGtOAO8=/?share_link_id=514024519054)
 * [Ideamanagement Platform Analyse (Miro)](https://miro.com/app/board/uXjVOAj_TMQ=/?share_link_id=69566450649)
-* [IdeaLize High Fidelity Prototyp] (https://xd.adobe.com/view/9c17bf45-775e-4458-a472-ccd936484138-c944/)
+* [IdeaLize High Fidelity Prototyp](https://xd.adobe.com/view/9c17bf45-775e-4458-a472-ccd936484138-c944/)
 </td>
 </tr>
 <tr>
