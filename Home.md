@@ -12,7 +12,7 @@
 |------|----------------------------------------|----------------|--|
 | @fischerm |  | ..... |  |
 | @mgehrmann |  | Product Owner / Protokolle, Verantwortlich für den Product Backlog | [Marcel Gehrmann](team-members/marcel-gehrmann) |
-| @sroessler |  |  | [Svenja Rößler](team-members/svenja-roessler) |
+| @sroessler |  |  | |
 | @gbehring |  |  |  |
 | @agrabus |  |  |  |
 | @bgierlich |  |  |  |
